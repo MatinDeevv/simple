@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  ![Public](https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge) ![Size](https://img.shields.io/badge/Size-1985KB-4A90E2?style=for-the-badge) ![MatinDeevv](https://img.shields.io/badge/Owner-MatinDeevv-6366f1?style=for-the-badge)
+  <img src="https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge" alt="Visibility"> <img src="https://img.shields.io/badge/1985%20KB-4A90E2?style=for-the-badge" alt="Size"> <img src="https://img.shields.io/badge/MatinDeevv-6366f1?style=for-the-badge" alt="Owner">
 </p>
 
 <p align="center">
@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-![fx](https://img.shields.io/badge/fx-2E86AB?style=flat-square) ![research-simulator](https://img.shields.io/badge/research-simulator-2E86AB?style=flat-square) ![ci-gated](https://img.shields.io/badge/ci-gated-2E86AB?style=flat-square) ![tested](https://img.shields.io/badge/tested-2E86AB?style=flat-square) ![python](https://img.shields.io/badge/python-2E86AB?style=flat-square)
+<img src="https://img.shields.io/badge/fx-2E86AB?style=flat-square" alt="fx"> <img src="https://img.shields.io/badge/research-simulator-2E86AB?style=flat-square" alt="research-simulator"> <img src="https://img.shields.io/badge/ci-gated-2E86AB?style=flat-square" alt="ci-gated"> <img src="https://img.shields.io/badge/tested-2E86AB?style=flat-square" alt="tested"> <img src="https://img.shields.io/badge/python-2E86AB?style=flat-square" alt="python">
 </p>
 
 <p align="center">
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![PowerShell](https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge) ![pytest](https://img.shields.io/badge/pytest-2E86AB?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![PowerShell](https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python"> <img src="https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge" alt="PowerShell"> <img src="https://img.shields.io/badge/pytest-2E86AB?style=for-the-badge" alt="pytest">
+<img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python"> <img src="https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge" alt="PowerShell">
 </p>
 
 ---
@@ -40,7 +40,7 @@
 
 ## 📖 Overview
 
-A well-engineered, tested, CI-gated FX research simulator. Built for rigorous research rather than live trading. Clean architecture with test coverage and CI gating.
+A well-engineered, tested, CI-gated FX research simulator.
 
 > This repository is part of the **MatinDeevv GitHub Portfolio** and has been professionally audited and scored as part of a comprehensive 52-repository portfolio review.
 
@@ -48,25 +48,29 @@ A well-engineered, tested, CI-gated FX research simulator. Built for rigorous re
 
 ## ✨ Features
 
-### ✅ CI-gated
-Automated testing on every change
 
-### ✅ Clean architecture
-Well-structured, maintainable code
+<div class="feature-card">
+  <strong>✅ CI-gated</strong><br>
+  Automated testing on every change
+</div>
 
-### ✅ Research tool
-Built for research, not live trading
+<div class="feature-card">
+  <strong>✅ Clean architecture</strong><br>
+  Well-structured, maintainable code
+</div>
 
-### ✅ Tested
-Full test coverage
+<div class="feature-card">
+  <strong>✅ Research tool</strong><br>
+  Built for research, not live trading
+</div>
 
 ---
 
 ## 🛠️ Tech Stack
 
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![PowerShell](https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge) ![pytest](https://img.shields.io/badge/pytest-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python"> <img src="https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge" alt="PowerShell"> <img src="https://img.shields.io/badge/pytest-2E86AB?style=for-the-badge" alt="pytest">
 
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![PowerShell](https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python"> <img src="https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge" alt="PowerShell">
 
 ---
 
@@ -167,5 +171,5 @@ All Rights Reserved. Internal use only.
 
 <p align="center">
   <b>Built with ⚡ for the MatinDeevv portfolio</b><br>
-  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a> • <a href="https://github.com/MatinDeevv?tab=repositories&q=&type=private&sort=updated">📊 Portfolio Overview</a>
+  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a>
 </p>
